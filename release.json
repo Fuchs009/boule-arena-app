@@ -1,14 +1,14 @@
 {
- "build": "2026-12-25.3",
- "seq": 3,
+ "build": "2026-12-26.1",
+ "seq": 4,
  "files": {
   "index.html": {
    "type": "text/html; charset=utf-8",
-   "sha256": "4f8bbf3dc6660f83224ab96d5b5a888e747e1b1231c90578da97066dafa264e3"
+   "sha256": "f5c40f747aa752ba2f6a420b9513a9193cc2c289d653dbf845f5705555f38485"
   },
   "pwa.js": {
    "type": "application/javascript; charset=utf-8",
-   "sha256": "6481371eb462f0886d31926dcf7f1456be12dcbd8663f4b1a96df1d784919f36"
+   "sha256": "932662a8727bf8d0c3cd1e0059d941c25937458da0c06ef63aef8682750dca65"
   },
   "manifest.webmanifest": {
    "type": "application/manifest+json",
