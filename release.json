@@ -1,0 +1,26 @@
+{
+ "build": "2026-12-25.1",
+ "seq": 1,
+ "files": {
+  "index.html": {
+   "type": "text/html; charset=utf-8",
+   "sha256": "44dcedb6cc4326bc466629cbab13e56419d5d404e85558f959838d134741c21d"
+  },
+  "pwa.js": {
+   "type": "application/javascript; charset=utf-8",
+   "sha256": "81894448f57ded2e02daf65d5576c35034463aa08d405bc481aee8de47cc9041"
+  },
+  "manifest.webmanifest": {
+   "type": "application/manifest+json",
+   "sha256": "83d765b857bbed19c5225ad822870f37f8d8371d1401820729dec438764b2882"
+  },
+  "icon-192.png": {
+   "type": "image/png",
+   "sha256": "152ca9039d768adc20054dc93e4a0ca44282d62f63d4f754a7004f050eff5aa5"
+  },
+  "icon-512.png": {
+   "type": "image/png",
+   "sha256": "a531e4ee0ffeeb1b0ee04d3ec5694162ffcaaea6faf85c620525f4e7569deeaa"
+  }
+ }
+}
