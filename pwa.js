@@ -1,6 +1,6 @@
 'use strict';
 (()=>{
- const BUILD='2026-12-26.4', HISTORY='boule-arena-pwa-history-v1';
+ const BUILD='2026-12-26.5', HISTORY='boule-arena-pwa-history-v1';
  const standaloneQuery=window.matchMedia?.('(display-mode: standalone)');
  function isStandalone(){return navigator.standalone===true||!!standaloneQuery?.matches}
  function platform(){const ua=navigator.userAgent||'';if(/Android/i.test(ua))return 'android';if(/iPhone|iPad|iPod/i.test(ua)||((navigator.platform==='MacIntel'||/Macintosh/i.test(ua))&&navigator.maxTouchPoints>1))return 'apple';return 'other'}
